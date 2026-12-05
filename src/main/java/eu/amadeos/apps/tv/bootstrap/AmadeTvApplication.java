@@ -12,6 +12,6 @@ public final class AmadeTvApplication {
     }
 
     public static void main(String[] args) {
-        AmadeApplication.launch(APP, injector -> injector.getInstance(MainPresenter.class).start(), new TvModule());
+        AmadeApplication.launchSingle(APP, args, injector -> injector.getInstance(MainPresenter.class).start(), new TvModule());
     }
 }
